@@ -174,7 +174,7 @@ function rect(l,b,om,vraag){const s=Math.min(36,300/l),w=l*s,h=b*s,X=30,Y=26;let
 
 // ---------- opslag: resultaten en extra oefeningen ----------
 // Plak hier de URL van je Google Apps Script (zie LEESMIJ.md). Leeg = resultaten blijven op het toestel.
-const RESULT_URL='';
+const RESULT_URL='https://script.google.com/macros/s/AKfycbyq9JiA0BSAtwfMcmcwQ8dByg3oQI3NOQeOfTWLrjnuexwOtcUI5EFlk5WqX0VlX9NDZg/exec';
 let db=null,extra=[],log=[],noWrite=false;
 const queueKey='achille-wachtrij';
 function queue(){try{return JSON.parse(localStorage.getItem(queueKey)||'[]')}catch(e){return[]}}
